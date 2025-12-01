@@ -1,0 +1,18 @@
+let oneEuroIs = {
+    "JPY": 156.5,
+    "USD": 1.07, 
+    "GBP": 0.87, 
+};
+const fromDollarToYen(dollars){
+    return (dollars / oneEuroIs["USD"]) * oneEuroIs["JPY"];
+
+}
+const fromEuroToDollar(euros){
+    return euros * oneEuroIs["USD"];
+}
+
+const fromYenToPound(yen){
+    return(yen / oneEuroIs["JPY"]) * oneEuroIs["GBP"];
+
+}
+module.exports = {fromEuroToDollar, fromDollarToYen, fromYenToPound};
